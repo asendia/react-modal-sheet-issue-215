@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-modal-sheet-issue-215/static/css/main.f855e6bc.css",
+    "main.js": "/react-modal-sheet-issue-215/static/js/main.296beadb.js",
+    "static/js/453.58c51bf7.chunk.js": "/react-modal-sheet-issue-215/static/js/453.58c51bf7.chunk.js",
+    "index.html": "/react-modal-sheet-issue-215/index.html",
+    "main.f855e6bc.css.map": "/react-modal-sheet-issue-215/static/css/main.f855e6bc.css.map",
+    "main.296beadb.js.map": "/react-modal-sheet-issue-215/static/js/main.296beadb.js.map",
+    "453.58c51bf7.chunk.js.map": "/react-modal-sheet-issue-215/static/js/453.58c51bf7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.296beadb.js"
+  ]
+}
